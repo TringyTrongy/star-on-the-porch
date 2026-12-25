@@ -9,7 +9,7 @@ Cut one panel of a paper star. All twenty panels get the cut, and the lamp insid
 - Tap the panel for a round hole. Drag for a long one.
 - Put coloured tissue behind a cut, and that colour reaches the wall.
 - Drag the star to turn it.
-- Keyboard: arrow keys move over the panel, Enter cuts.
+- Keyboard: arrow keys move over the panel, Enter cuts, and Shift with the arrows draws a long cut.
 
 ## How it works
 
