@@ -19,7 +19,7 @@ export function within(x, y) { let d = Infinity; for (let i = 0; i < 3; i++) { c
 export const TISSUE = ['none', 'yellow', 'pink', 'green', 'blue'], MOST = 60;
 export function cut(x1, y1, x2, y2, tissue = 0) { const q = (v) => Math.round(v * 500) / 500; return { x1: q(x1), y1: q(y1), x2: q(x2), y2: q(y2), tissue }; }
 export const holes = (cuts) => cuts.length * PANELS;
-/** Write the star into a link, and read it back. Numbers are 0 to 999 thousandths, two letters each. */
+/** Write the star into a link, and read it back. Places are kept to the nearest 1/500, two letters each. */
 const ABC = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_', PAPERS = 5;
 const put = (n) => ABC[n >> 6] + ABC[n & 63], get = (s, i) => ABC.indexOf(s[i]) * 64 + ABC.indexOf(s[i + 1]);
 export function write(paper, cuts) { return `1${paper}${cuts.map((c) => [c.x1, c.y1, c.x2, c.y2].map((v) => put(Math.max(0, Math.min(4095, Math.round(v * 500))))).join('') + c.tissue).join('')}`; }
